@@ -21,4 +21,8 @@ https://github.com/kkdai/consistent \
 https://github.com/kkdai/raftserver
 
 [infra] \
-(Optional) Experience working with cluster environments and/or containers. ie. Kubernetes, Docker
+(Optional) Experience working with cluster environments and/or containers. ie. Kubernetes, Docker \
+Istio and Envoy, API gateways \
+MongoDB, redis	\
+Kafka, ZMQ, gRPC, ZooKeeper \
+prometheus/grafana
