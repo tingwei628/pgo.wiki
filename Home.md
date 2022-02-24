@@ -18,3 +18,4 @@ https://github.com/gothinkster/golang-gin-realworld-example-app
 [algo] \
 https://github.com/kkdai/paxos \
 https://github.com/kkdai/consistent \
+https://github.com/kkdai/raftserver
