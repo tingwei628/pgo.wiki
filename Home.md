@@ -15,6 +15,10 @@ trading machine
 
 login/signup/logout/forgot pw/
 
+[real world] \
+https://github.com/go-training/go-transaction-example \
+https://github.com/go-training/training
+
 [template] \
 https://github.com/gothinkster/golang-gin-realworld-example-app
 
