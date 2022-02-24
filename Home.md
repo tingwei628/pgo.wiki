@@ -1,6 +1,10 @@
 [todo] \
 unit test/ CRUD
 
+collect tg channel messages
+
+collect twitter space
+
 high-concurrency, high-availability, high-scalability
 
 micro-services
