@@ -1,3 +1,4 @@
+[todo] \
 unit test/ CRUD
 
 high-concurrency, high-availability, high-scalability
@@ -8,6 +9,11 @@ RESTful API and web socket
 
 trading machine
 
-[template] https://github.com/gothinkster/golang-gin-realworld-example-app
-
 login/signup/logout/forgot pw/
+
+[template] \
+https://github.com/gothinkster/golang-gin-realworld-example-app
+
+
+[algo] \
+https://github.com/kkdai/paxos
