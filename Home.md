@@ -35,6 +35,7 @@ MongoDB, redis	\
 Kafka, ZMQ, gRPC, ZooKeeper \
 prometheus/grafana
 
+[dockerize]
 
 ## MicroServices
 Gin+ Go-Micro + Consul(for Service Registration and Discovery)
