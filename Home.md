@@ -17,7 +17,8 @@ trading machine
 login/signup/logout/forgot pw/
 
 [chat] \
-[Building a live chat with Go, NATS, Redis and Websockets](https://ribice.medium.com/building-a-live-chat-with-go-nats-redis-and-websockets-cb3edbc940ca)
+[Building a live chat with Go, NATS, Redis and Websockets](https://ribice.medium.com/building-a-live-chat-with-go-nats-redis-and-websockets-cb3edbc940ca) \
+https://github.com/ortuman/jackal
 
 [payment] \
 [stripe-payments-demo](https://github.com/stripe/stripe-payments-demo)
