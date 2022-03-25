@@ -16,6 +16,9 @@ trading machine
 
 login/signup/logout/forgot pw/
 
+[blog (go through)]\
+https://kevwan.medium.com
+
 [chat] \
 [Building a live chat with Go, NATS, Redis and Websockets](https://ribice.medium.com/building-a-live-chat-with-go-nats-redis-and-websockets-cb3edbc940ca) \
 https://github.com/ortuman/jackal \
