@@ -22,6 +22,9 @@ https://github.com/ortuman/jackal \
 [How to Build an ASP.NET Core C# Kubernetes Microservice Architecture with Angular on Local Docker Desktop using Ingress
 ](https://dev.to/christianzink/how-to-build-an-asp-net-core-kubernetes-microservices-architecture-with-angular-on-local-docker-desktop-using-ingress-395n) \
 
+[rate limit] \
+https://dev.to/mauriciolinhares/rate-limiting-http-requests-in-go-using-redis-51m7
+
 [ticket] \
 https://github.com/GuoZhaoran/spikeSystem
 
