@@ -23,7 +23,8 @@ https://github.com/ortuman/jackal \
 ](https://dev.to/christianzink/how-to-build-an-asp-net-core-kubernetes-microservices-architecture-with-angular-on-local-docker-desktop-using-ingress-395n) \
 
 [rate limit] \
-https://dev.to/mauriciolinhares/rate-limiting-http-requests-in-go-using-redis-51m7
+https://dev.to/mauriciolinhares/rate-limiting-http-requests-in-go-using-redis-51m7 \
+https://www.binpress.com/rate-limiting-with-redis-1/
 
 [ticket] \
 https://github.com/GuoZhaoran/spikeSystem
