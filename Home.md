@@ -33,6 +33,9 @@ https://www.binpress.com/rate-limiting-with-redis-1/
 [url shorter] \
 https://github.com/gophercises/urlshort
 
+[hacker news] \
+https://github.com/gophercises/quiet_hn
+
 [ticket] \
 https://github.com/GuoZhaoran/spikeSystem
 
