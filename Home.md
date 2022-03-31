@@ -30,6 +30,9 @@ https://github.com/ortuman/jackal \
 https://dev.to/mauriciolinhares/rate-limiting-http-requests-in-go-using-redis-51m7 \
 https://www.binpress.com/rate-limiting-with-redis-1/
 
+[url shorter] \
+https://github.com/gophercises/urlshort
+
 [ticket] \
 https://github.com/GuoZhaoran/spikeSystem
 
