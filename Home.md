@@ -13,6 +13,7 @@ trading machine
 [admin] \
 login/signup/logout/forgot pw \
 zap(logging released by Uber) \
+https://philipptanlak.com/web-frontends-in-go/ \
 [go-admin](https://github.com/GoAdminGroup/go-admin) -> template.go (front end is "html/template") \
 [go-admin](https://github.com/go-admin-team/go-admin) \
 [gin-vue-admin](https://github.com/flipped-aurora/gin-vue-admin)
