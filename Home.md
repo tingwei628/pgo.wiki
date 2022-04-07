@@ -23,6 +23,7 @@ login/signup/logout/forgot pw/
 
 
 [chat] \
+[gochat](https://github.com/LockGit/gochat) \
 [Building a live chat with Go, NATS, Redis and Websockets](https://ribice.medium.com/building-a-live-chat-with-go-nats-redis-and-websockets-cb3edbc940ca) \
 https://github.com/ortuman/jackal \
 [How to Build an ASP.NET Core C# Kubernetes Microservice Architecture with Angular on Local Docker Desktop using Ingress
