@@ -1,3 +1,6 @@
+[practice real worl project] \
+[7 days golang programs from scratch](https://github.com/geektutu/7days-golang)
+
 [todo] \
 unit test/ CRUD
 
@@ -17,6 +20,7 @@ trading machine
 login/signup/logout/forgot pw/
 
 [tutorialedge golang](https://tutorialedge.net/course/golang/)
+
 
 [blog (go through)]\
 https://kevwan.medium.com \
