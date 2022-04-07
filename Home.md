@@ -23,6 +23,8 @@ login/signup/logout/forgot pw/
 
 
 [blog (go through)]\
+[Go 语言简明教程](https://geektutu.com/post/quick-golang.html) \
+[Go Gin 简明教程](https://geektutu.com/post/quick-go-gin.html) \
 https://kevwan.medium.com \
 https://threedots.tech/post/
 
