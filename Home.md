@@ -16,6 +16,8 @@ trading machine
 
 login/signup/logout/forgot pw/
 
+[tutorialedge golang](https://tutorialedge.net/course/golang/)
+
 [blog (go through)]\
 https://kevwan.medium.com \
 https://threedots.tech/post/
