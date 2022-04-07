@@ -1,23 +1,20 @@
 [practice real worl project] \
 [7 days golang programs from scratch](https://github.com/geektutu/7days-golang) / [文件](https://geektutu.com/post/gee.html)
 
-[todo] \
-unit test/ CRUD
-
-collect tg channel messages
-
-collect twitter space
-
-high-concurrency, high-availability, high-scalability
-
+[idea] \
+collect tg channel messages \
+collect twitter space \
+high-concurrency, high-availability, high-scalability \
 micro-services \
-Gin+ Go-Micro + Consul(for Service Registration and Discovery)
-
-RESTful API and web socket
-
+Gin+ Go-Micro + Consul(for Service Registration and Discovery) \
+RESTful API and web socket \
 trading machine
 
-login/signup/logout/forgot pw/
+[admin] \
+login/signup/logout/forgot pw \
+zap(logging released by Uber) \
+[go-admin](https://github.com/go-admin-team/go-admin) \
+[gin-vue-admin](https://github.com/flipped-aurora/gin-vue-admin)
 
 [tutorialedge golang](https://tutorialedge.net/course/golang/)
 
@@ -26,8 +23,7 @@ login/signup/logout/forgot pw/
 [gochat](https://github.com/LockGit/gochat) \
 [Building a live chat with Go, NATS, Redis and Websockets](https://ribice.medium.com/building-a-live-chat-with-go-nats-redis-and-websockets-cb3edbc940ca) \
 https://github.com/ortuman/jackal \
-[How to Build an ASP.NET Core C# Kubernetes Microservice Architecture with Angular on Local Docker Desktop using Ingress
-](https://dev.to/christianzink/how-to-build-an-asp-net-core-kubernetes-microservices-architecture-with-angular-on-local-docker-desktop-using-ingress-395n) \
+[How to Build an ASP.NET Core C# Kubernetes Microservice Architecture with Angular on Local Docker Desktop using Ingress](https://dev.to/christianzink/how-to-build-an-asp-net-core-kubernetes-microservices-architecture-with-angular-on-local-docker-desktop-using-ingress-395n) \
 
 [rate limit] \
 https://dev.to/mauriciolinhares/rate-limiting-http-requests-in-go-using-redis-51m7 \
