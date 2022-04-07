@@ -22,12 +22,6 @@ login/signup/logout/forgot pw/
 [tutorialedge golang](https://tutorialedge.net/course/golang/)
 
 
-[blog (go through)]\
-[Go 语言简明教程](https://geektutu.com/post/quick-golang.html) \
-[Go Gin 简明教程](https://geektutu.com/post/quick-go-gin.html) \
-https://kevwan.medium.com \
-https://threedots.tech/post/
-
 [chat] \
 [Building a live chat with Go, NATS, Redis and Websockets](https://ribice.medium.com/building-a-live-chat-with-go-nats-redis-and-websockets-cb3edbc940ca) \
 https://github.com/ortuman/jackal \
