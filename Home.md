@@ -64,5 +64,5 @@ MongoDB, redis	\
 Kafka, ZMQ, gRPC, ZooKeeper \
 prometheus/grafana
 
-[[dockerize]](https://github.com/tingwei628/go-study/blob/master/note/dockerfile_practice.md)
-
+[[dockerize]](https://github.com/tingwei628/go-study/blob/master/note/dockerfile_practice.md) \
+[deploy API to Kubernetes](https://github.com/kisulken/bulletinApi)
