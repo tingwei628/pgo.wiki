@@ -9,6 +9,10 @@ https://github.com/krmall/krmall \
 https://github.com/christophe12/Go-e-shop \
 https://github.com/quangdangfit/goshop \
 https://github.com/Lanseuo/go-ecommerce-api \
+https://github.com/gieart87/gotoko \
+https://github.com/ajanthan/go-ecommerce-demo \
+https://github.com/mishnit/Grab \
+https://github.com/nivin-studio/go-zero-mall
 
 [tracing] \
 https://dev.to/aleksk1ng
