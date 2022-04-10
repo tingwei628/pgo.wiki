@@ -4,6 +4,11 @@ https://github.com/gominima/minima
 [practice real worl project] \
 [7 days golang programs from scratch](https://github.com/geektutu/7days-golang) / [文件](https://geektutu.com/post/gee.html)
 
+
+[tracing] \ 
+https://dev.to/aleksk1ng
+
+
 [idea] \
 collect tg channel messages \
 collect twitter space \
