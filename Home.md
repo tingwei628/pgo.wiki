@@ -2,8 +2,8 @@
 https://github.com/gominima/minima
 
 [practice real worl project] \
-[7 days golang programs from scratch](https://github.com/geektutu/7days-golang) / [文件](https://geektutu.com/post/gee.html)
-
+[7 days golang programs from scratch](https://github.com/geektutu/7days-golang) / [文件](https://geektutu.com/post/gee.html) \
+https://github.com/go-programming-tour-book
 
 [tracing] \ 
 https://dev.to/aleksk1ng
