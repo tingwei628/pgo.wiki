@@ -78,6 +78,7 @@ https://github.com/kkdai/consistent \
 https://github.com/kkdai/raftserver
 
 [infra] \
+[golang-dev-with-kubernetes-helm-and-skaffold](https://tompriordev.com/2022/04/16/golang-dev-with-kubernetes-helm-and-skaffold/) \
 (Optional) Experience working with cluster environments and/or containers. ie. Kubernetes, Docker \
 Istio and Envoy, API gateways \
 MongoDB, redis	\
