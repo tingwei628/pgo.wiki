@@ -3,6 +3,9 @@
 https://app.codecrafters.io/courses/docker/overview \
 https://github.com/go-programming-tour-book
 
+[free api] \
+https://github.com/public-apis/public-apis \
+
 [e commerce] \
 https://github.com/netlify/gocommerce \
 https://github.com/masterraf21/ecommerce-backend \
