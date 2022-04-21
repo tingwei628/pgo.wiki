@@ -3,6 +3,8 @@
 https://app.codecrafters.io/courses/docker/overview \
 https://github.com/go-programming-tour-book
 
+https://github.com/alash3al/redix
+
 [free api] \
 https://github.com/public-apis/public-apis \
 
