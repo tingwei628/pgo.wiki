@@ -73,6 +73,10 @@ https://github.com/GuoZhaoran/spikeSystem
 https://github.com/go-training/go-transaction-example \
 https://github.com/go-training/training
 
+[snowflake] \
+https://github.com/bwmarrin/snowflake \
+https://github.com/godruoyi/go-snowflake
+
 [template] \
 https://github.com/gothinkster/golang-gin-realworld-example-app
 
