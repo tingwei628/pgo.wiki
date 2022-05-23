@@ -35,6 +35,7 @@ RESTful API and web socket \
 trading machine
 
 [admin] \
+[goth: authentication packages for Go web applications](https://github.com/markbates/goth) \
 login/signup/logout/forgot pw \
 zap(logging released by Uber) \
 https://philipptanlak.com/web-frontends-in-go/ \
