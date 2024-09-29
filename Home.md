@@ -5,6 +5,9 @@ https://github.com/go-programming-tour-book
 
 https://github.com/alash3al/redix
 
+Third Party Oauth
+Payments (藍新、綠界)
+
 [free api] \
 https://github.com/public-apis/public-apis \
 
