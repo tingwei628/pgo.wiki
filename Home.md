@@ -6,7 +6,7 @@ https://github.com/go-programming-tour-book
 https://github.com/alash3al/redix
 
 Third Party Oauth
-Payments (藍新、綠界)
+Payments ([藍新金流](https://www.newebpay.com)、[綠界金流](https://github.com/ECPay)、[統一金流](https://github.com/payuni))
 
 [free api] \
 https://github.com/public-apis/public-apis \
