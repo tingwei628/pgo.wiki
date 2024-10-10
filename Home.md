@@ -1,3 +1,6 @@
+[web api]
+https://dev.to/neelp03/series/29062
+
 [practice real worl project] \
 [7 days golang programs from scratch](https://github.com/geektutu/7days-golang) / [文件](https://geektutu.com/post/gee.html) \
 https://app.codecrafters.io/courses/docker/overview \
