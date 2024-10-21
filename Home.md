@@ -56,7 +56,8 @@ https://blog.logrocket.com/using-golang-templates/ \
 [tutorialedge golang](https://tutorialedge.net/course/golang/)
 
 [auth] \
-[authorizer](https://github.com/authorizerdev/authorizer/tree/main)
+[authorizer](https://github.com/authorizerdev/authorizer/tree/main) \
+[github.com/open-policy-agent](https://github.com/open-policy-agent/opa)
 
 
 [chat] \
