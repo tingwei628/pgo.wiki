@@ -23,3 +23,11 @@ func main() {
 ```
 
 - implement `Set` data structure with `map[string]struct{}`
+
+- start 3 goroutines to sequentially print "123" in a loop 100 times.
+
+- write a program to limit the execution of 10 goroutines at a time, adding a new goroutine whenever one finishes execution.
+
+- explain `sync.map`
+
+- explain mutex, rwlock, spinlock under GMP
