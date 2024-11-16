@@ -1,5 +1,4 @@
-### slice
-explain
+- explain
 ```go
 
 func main() {
