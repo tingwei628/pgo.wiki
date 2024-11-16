@@ -23,6 +23,46 @@ func main() {
 */
 ```
 
+
+- Modify it to print it orderly.
+```go
+func main() {
+        values := []int{1,2,3,4,5,6,7,8}
+        for _,v := range values {
+                go func(){
+                        println(v)
+                }()
+        }
+}
+```
+
+my sol
+```go
+
+func main() {
+	values := []int{1, 2, 3, 4, 5, 6, 7, 8}
+
+	ch := make(chan int)
+
+	for _, v := range values {
+		
+		go func(ch <-chan int) {
+			fmt.Println(<-ch)
+		}(ch)
+		
+		ch <- v
+	}
+
+	time.Sleep(1)
+}
+
+
+```
+
+
+
+
+
 - implement `Set` data structure with `map[string]struct{}`
 
 - start 3 goroutines to sequentially print "123" in a loop 100 times.
