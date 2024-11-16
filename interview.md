@@ -28,6 +28,8 @@ func main() {
 
 - write a program to limit the execution of 10 goroutines at a time, adding a new goroutine whenever one finishes execution.
 
+- 1000 tasks(goroutines) and set each goroutine with a timeout of 1 second
+
 - explain `sync.map`
 
 - explain mutex, rwlock, spinlock under GMP
