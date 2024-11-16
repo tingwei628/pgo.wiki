@@ -1,3 +1,4 @@
+## Basic 
 - explain
 ```go
 
@@ -33,3 +34,15 @@ func main() {
 - explain `sync.map`
 
 - explain mutex, rwlock, spinlock under GMP
+
+
+
+## Design
+
+- job scheduler
+```
+You need to design and implement a system that is responsible for scheduling a large number of timed tasks and
+ensuring that these tasks execute on time every night at 1 AM. Additionally, 
+the system must handle exception scenarios and task retries, and 
+efficiently handle message backlog and high load issues.
+```
