@@ -15,13 +15,19 @@ func main() {
    b[0] = 10
    fmt.Println(a)  
 }
-
 /*
 [1,2,4]
 [1,2,4]
 [1,2,4]
 */
 ```
+sol
+```
+第一次 append：修改了共享的底層陣列，因此 a 的內容被改變。
+第二次 append：容量不足時，b 分配新的底層陣列，與 a 分離。
+修改 b[0]：因為分離後的底層陣列，a 不受影響。
+```
+
 
 
 - Modify it to print it orderly.
