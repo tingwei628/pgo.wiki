@@ -1,0 +1,2 @@
+- [The Big Picture of Go Performance: Profiling with pprof & Tracing](https://medium.com/@jedwaltondev/the-big-picture-of-go-performance-profiling-with-pprof-tracing-3f519c1da6a5)
+- [Optimizing Concurrency in Go: From Naive Goroutines to Lean Worker Pools](https://medium.com/@jedwaltondev/optimizing-concurrency-in-go-from-naive-goroutines-to-lean-worker-pools-6a42e7118f30)
